@@ -1,6 +1,7 @@
 name: build openwrt
 
 on:
+  push:
   workflow_dispatch:
     inputs:
       tag:
